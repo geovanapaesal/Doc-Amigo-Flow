@@ -18,7 +18,7 @@ Assim, sua equipe sabe de onde cada paciente chegou, e você consegue entender q
 
 ### O que você vê no Amigo Flow
 
-<figure><img src="../../.gitbook/assets/image.png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (98).png" alt="" width="563"><figcaption></figcaption></figure>
 
 Para cada contato que chegou por um anúncio, o Amigo Flow registra as informações que a Meta envia:
 
