@@ -1,0 +1,20 @@
+# Lançamentos de dezembro
+
+### Pesquisa de satisfação: saiba quem saiu insatisfeito e por quê
+
+Agora você acompanha em um só lugar todas as respostas da pesquisa de satisfação que o paciente recebe após o atendimento. O relatório dá destaque aos detratores, pacientes que deram 1 ou 2 estrelas para a clínica ou para o médico, e mostra os principais motivos de insatisfação. Assim, sua equipe identifica o problema e fala com o paciente sem sair da tela.
+
+* **Onde encontrar:** no módulo Relatórios, grupo Atendimento, item Pesquisa de satisfação.
+* **Visão geral do período:** acompanhe o total de respostas e a taxa de resposta, a nota média da clínica, a nota média dos médicos e a quantidade de detratores.
+* **Distribuição das notas:** veja quantas avaliações cada nota recebeu, de 5 a 1 estrela, alternando entre o atendimento da clínica e o atendimento médico.
+* **Detratores por profissional:** descubra quais profissionais concentram mais detratores e qual é o principal motivo de cada um. Clique em um profissional para ver só as avaliações dele.
+* **Principais motivos dos detratores:** entenda o que mais pesa na insatisfação, separado entre atendimento da clínica (como tempo de espera e recepção) e atendimento médico (como pontualidade e clareza nas explicações). Clique em um motivo para filtrar as avaliações.
+* **Avaliações:** consulte todas as respostas do período, filtre com um clique por Detratores ou Com comentário e clique na linha para ler o comentário do paciente.
+* **Fale com o paciente:** clique no ícone de balão para abrir a conversa no chat do Amigo Flow, sem sair do relatório.
+* **Filtros e exportação:** filtre por paciente, período, profissional e unidade, e exporte a lista de avaliações em XLS.
+
+O relatório está disponível para usuários administradores de clínicas com o Amigo Flow ativo, ou seja, com pelo menos um canal conectado.
+
+<figure><img src="../../.gitbook/assets/Captura de Tela 2026-12-02 às 08.58.37.png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/Captura de Tela 2026-12-02 às 08.59.27.png" alt=""><figcaption></figcaption></figure>
