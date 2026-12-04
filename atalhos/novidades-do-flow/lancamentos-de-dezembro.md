@@ -1,5 +1,17 @@
 # Lançamentos de dezembro
 
+### Novo botão de ação Pagar com Amigo Pay no WhatsApp
+
+Clínicas com Amigo Pay ativo podem configurar a ação Pagar nos templates de mensagem. No envio, a equipe escolhe um lançamento Amigo Pay Aguardando baixa, vinculado ao paciente, e o paciente recebe o botão Pagar para quitar o valor pelo link.\
+Após a confirmação do pagamento, o lançamento original é marcado como Recebido automaticamente, sem criar uma nova cobrança.\
+Esse fluxo, por enquanto, funciona apenas para envios manuais na conversa.
+
+<figure><img src="../../.gitbook/assets/Captura de Tela 2026-12-04 às 10.21.33.png" alt="" width="165"><figcaption></figcaption></figure>
+
+Para clínicas sem Amigo Pay o botão não tem funcionalidade.
+
+<figure><img src="../../.gitbook/assets/image (100).png" alt="" width="563"><figcaption></figcaption></figure>
+
 ### Novidade em Meus chats: Envios sem resposta
 
 A Central de Atendimento ganhou uma fila para a recepção acompanhar, em um só lugar, as mensagens enviadas por toda a clínica que ainda não tiveram resposta do paciente.

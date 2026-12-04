@@ -37,15 +37,16 @@ Na área de edição, abaixo do corpo da mensagem, clique no botão:
 
 Isso abrirá um menu com os tipos de botão disponíveis:
 
-| Botão               | O que acontece quando o paciente clica                        |
-| ------------------- | ------------------------------------------------------------- |
-| Confirmar consulta  | Status da agenda atualizado para "Confirmado" automaticamente |
-| Cancelar consulta   | Status da agenda atualizado para "Cancelado" automaticamente  |
-| Assinar documento   | Fluxo de assinatura pelo Signbox é aberto                     |
-| Ver orçamento       | Fluxo de envio de orçamento do paciente                       |
-| Ver Documento       | Fluxo de envio de documentos pelo prontuário do paciente      |
-| Falar com Atendente | Transfere automaticamente para o setor principal              |
-| Atualizar cadastro  | Abre o formulário cadastral vinculado ao atendimento          |
+| Botão               | O que acontece quando o paciente clica                                                                                     |
+| ------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Confirmar consulta  | Status da agenda atualizado para "Confirmado" automaticamente                                                              |
+| Cancelar consulta   | Status da agenda atualizado para "Cancelado" automaticamente                                                               |
+| Assinar documento   | Fluxo de assinatura pelo Signbox é aberto                                                                                  |
+| Ver orçamento       | Fluxo de envio de orçamento do paciente                                                                                    |
+| Ver Documento       | Fluxo de envio de documentos pelo prontuário do paciente                                                                   |
+| Falar com Atendente | Transfere automaticamente para o setor principal                                                                           |
+| Atualizar cadastro  | Abre o formulário cadastral vinculado ao atendimento                                                                       |
+| Pagar               | Abre o pagamento Amigo Pay do lançamento selecionado; após o pagamento, o lançamento passa para "Recebido" automaticamente |
 
 \
 **✔️ Regras importantes**
@@ -161,3 +162,56 @@ Para atendimentos por convênio, o formulário também solicita:
 O paciente confirma que os dados são verdadeiros e envia as alterações de uma vez. Depois do envio, a tela confirma a atualização e o sistema registra os dados.
 
 O link deixa de funcionar após o envio. Links inválidos ou expirados exibem uma orientação na tela.
+
+#### Pagar (Amigo Pay)
+
+Com o botão **Pagar**, a clínica envia ao paciente o link de pagamento Amigo Pay de um recebimento que já está no extrato aguardando baixa. O paciente toca em **Pagar**, paga pelo link e a baixa acontece automaticamente no próprio lançamento — sem criar uma cobrança nova e sem gerar saldo duplicado.
+
+**Quem pode usar**
+
+A ação **Pagar** fica disponível apenas para clínicas com o **Amigo Pay ativo**. No seletor de ações, ela aparece com o selo Amigo Pay. Se a clínica não tiver o Amigo Pay ativo, a ação não é exibida.
+
+**Quais lançamentos podem ser cobrados**
+
+O botão só pode ser vinculado a recebimentos que atendem a todos os critérios abaixo:
+
+* status **Aguardando baixa**;
+* valor maior que zero;
+* forma de pagamento **Amigo Pay** (link ou Pix Amigo Pay).
+
+Lançamentos com outras formas de pagamento — dinheiro, cartão/maquininha, nota promissória, convênio, conversão ou pré-pago — não podem ser cobrados pelo botão.
+
+**Como configurar o template**
+
+1. Crie ou edite um modelo e, na área de botões, adicione um botão de ação.
+2. Selecione a ação **Pagar**. O texto padrão exibido ao paciente é "Pagar".
+3. No corpo da mensagem, recomendamos usar as variáveis `{{valor}}`, `{{descricao}}` (orçamento ou atendimento) e `{{vencimento}}`, para o paciente saber exatamente o que está pagando.
+4. Envie o modelo para aprovação da Meta na categoria **Utility**. O modelo só aparece para envio depois de aprovado.
+
+**Como enviar a cobrança ao paciente**
+
+1. Na conversa com o paciente, selecione o template com o botão **Pagar**.
+2. Preencha o campo obrigatório **Lançamento a cobrar**. Ele mostra quantos lançamentos estão em aberto e lista apenas os elegíveis do paciente, com descrição, vencimento e valor.
+3. Selecione o lançamento e envie. Enquanto nenhum lançamento estiver selecionado, o botão **Enviar** fica desabilitado.
+
+Se o paciente não tiver nenhum lançamento elegível, o sistema informa que não há lançamento em aberto e não permite o envio desse template.
+
+**O que acontece com o paciente**
+
+* Ao tocar em **Pagar**, o paciente é direcionado à página de pagamento Amigo Pay do lançamento selecionado.
+* O valor é o do lançamento e não pode ser alterado pelo paciente.
+* Quando o pagamento é confirmado, o mesmo lançamento passa de **Aguardando baixa** para **Recebido** no extrato do paciente. Nenhum lançamento novo é criado.
+
+**Reenvio da cobrança**
+
+Se o lançamento já tiver um link Amigo Pay válido, o sistema reutiliza esse link. Reenviar a cobrança do mesmo lançamento não gera links duplicados — todos os botões **Pagar** enviados levam ao mesmo pagamento.
+
+**Onde o botão pode ser usado**
+
+Templates com o botão **Pagar** são enviados individualmente, pela conversa com o paciente. Eles não aparecem na seleção de modelos de **campanhas** nem de **envios automáticos**.
+
+**Limitações**
+
+* Cada envio cobra um único lançamento — não é possível consolidar vários lançamentos em um mesmo link.
+* Não há pagamento parcial: o paciente paga o valor total do lançamento.
+* O pagamento acontece na página do Amigo Pay, fora do WhatsApp.
