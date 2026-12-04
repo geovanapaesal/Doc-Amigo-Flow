@@ -36,19 +36,54 @@ Veja aqui o tour guiado:
 
 As conversas ficam separadas em filas. Assim, você vê primeiro o que precisa da sua ação.
 
-| Fila             | O que mostra                                                   |
-| ---------------- | -------------------------------------------------------------- |
-| Minhas conversas | Atendimentos atribuídos a você                                 |
-| Com o agente     | Atendimentos conduzidos pelo agente de IA                      |
-| Em aguardo       | Conversas que ainda não têm atendente responsável              |
-| Todos            | Todos os atendimentos ativos da clínica, com seleção por setor |
-| Histórico        | Conversas encerradas                                           |
+| Fila                | O que mostra                                                      |
+| ------------------- | ----------------------------------------------------------------- |
+| Minhas conversas    | Atendimentos atribuídos a você                                    |
+| Com o agente        | Atendimentos conduzidos pelo agente de IA                         |
+| Em aguardo          | Conversas que ainda não têm atendente responsável                 |
+| Todos               | Todos os atendimentos ativos da clínica, com seleção por setor    |
+| Histórico           | Conversas encerradas                                              |
+| Envios sem resposta | Mensagens enviadas pela clínica que o contato ainda não respondeu |
 
 Cada fila mostra um contador com o número de conversas, e a fila aberta fica destacada em azul. Quando uma fila está vazia, uma mensagem explica o motivo. Em Minhas conversas, por exemplo, você vê "Nenhum atendimento em andamento" até assumir a primeira conversa.
 
 Sem nenhuma conversa aberta, o painel central mostra atalhos com o número de conversas em aguardo, com o agente e em envios sem resposta, além do botão **Nova conversa**. É um resumo rápido do que pede a sua atenção.
 
 <figure><img src="../../.gitbook/assets/image (84).png" alt=""><figcaption></figcaption></figure>
+
+##### Envios sem resposta (novo)
+
+Nesta fila você acompanha as mensagens que a clínica enviou e que o contato ainda não respondeu. Assim, a recepção decide quando insistir ou mudar a abordagem, sem misturar esses envios aos atendimentos em andamento.
+
+Ela fica logo abaixo das filas de atendimento, separada por um divisor, com ícone de avião de papel e contador cinza com o total de conversas.
+
+##### Quais conversas aparecem
+
+* Toda conversa em que a última mensagem foi enviada pela clínica por **campanha**, **envio em massa** (planilha), **envio automático** (confirmação, orçamento em aberto, aniversariantes, pós-atendimento etc.) ou **envio manual**.
+* Assim que o contato responde, a conversa sai da fila na hora e passa para as filas de atendimento.
+* Conversas em que o contato já respondeu não entram, mesmo que a última mensagem seja da clínica.
+* Cada envio fica na fila por até 7 dias. Finalizar o atendimento não tira a conversa da fila.
+* A fila mostra os envios de toda a clínica, não só os seus. Como o envio manual abre um atendimento com você, essa conversa também aparece em **Minhas conversas**.
+* O link de telemedicina enviado automaticamente pelo agendamento não entra. Se alguém da equipe enviar o link, ele entra como envio manual.
+
+##### O que cada item mostra
+
+* o contato;
+* a mensagem enviada ("Você: …");
+* quando ela foi enviada;
+* o ícone de origem. Passe o mouse para ver o nome da campanha, do envio automático ou de quem enviou manualmente;
+* o status do envio, conforme o retorno do WhatsApp: **Lido**, **Entregue**, **Enviado** ou **Não entregue** (em vermelho).
+
+##### Filtros da fila
+
+* No topo da lista, os filtros rápidos **Todos · Campanhas · Automáticos · Manuais** separam os envios pela origem, cada um com seu contador.
+* Combine os filtros rápidos com a busca e com os filtros de etiquetas, contas e origem. Nesta fila, o filtro de origem considera a origem do envio: dá para escolher uma campanha específica ou um tipo de envio automático.
+* Os filtros de tema, atendente e situação não aparecem aqui, porque descrevem o atendimento, não o envio.
+* A lista fica sempre em **Mais recentes**, pela data do último envio sem resposta.
+
+##### Ao abrir a conversa
+
+Uma mensagem de sistema mostra a origem e a mensagem enviada, como "Enviado manualmente por…" ou "Conversa iniciada por automação · Orçamento". Se a janela de 24 horas estiver fechada, o rodapé só oferece o envio de um novo modelo aprovado. Veja mais em **7. Janela de atendimento do WhatsApp**.
 
 ### 2. Lista de conversas
 

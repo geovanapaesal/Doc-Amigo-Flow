@@ -1,5 +1,14 @@
 # Lançamentos de dezembro
 
+### Novidade em Meus chats: Envios sem resposta
+
+A Central de Atendimento ganhou uma fila para a recepção acompanhar, em um só lugar, as mensagens enviadas por toda a clínica que ainda não tiveram resposta do paciente.
+
+* Inclui campanhas, envios em massa, automáticos e manuais. Dá para filtrar pela origem e conferir o status de cada envio.
+* Os envios ficam na fila por até 7 dias. Quando o paciente responde, a conversa passa em tempo real para as filas de atendimento.
+
+<figure><img src="../../.gitbook/assets/image (99).png" alt=""><figcaption></figcaption></figure>
+
 ### Pesquisa de satisfação: saiba quem saiu insatisfeito e por quê
 
 Agora você acompanha em um só lugar todas as respostas da pesquisa de satisfação que o paciente recebe após o atendimento. O relatório dá destaque aos detratores, pacientes que deram 1 ou 2 estrelas para a clínica ou para o médico, e mostra os principais motivos de insatisfação. Assim, sua equipe identifica o problema e fala com o paciente sem sair da tela.
