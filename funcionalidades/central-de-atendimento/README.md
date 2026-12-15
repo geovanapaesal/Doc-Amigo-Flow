@@ -301,11 +301,60 @@ Resolva a demanda sem sair do atendimento:
 
 * **Criar tarefa:** defina prazo e responsável. A tarefa aparece em Meu dia de quem for o responsável.
 * **Criar oportunidade:** o formulário já abre com o contato preenchido, e o sistema avisa se existir uma oportunidade parecida.
-* **Agendar consulta:** siga o fluxo da agenda e volte ao chat ao terminar. Se o contato for um lead, o sistema oferece criar o cadastro antes.
+* **Agendar consulta:** use o botão Agendar no perfil do contato para marcar o atendimento no painel ao lado da conversa, com a disponibilidade real da agenda. Se o contato for um lead, o cadastro vem antes. Veja o passo a passo abaixo.
 * **Enviar documento ou orçamento:** envie e acompanhe a situação pela conversa.
 * **Criar anotação no prontuário:** disponível apenas para pacientes.
 
 Cada ação fica registrada na conversa, com acesso direto ao item criado. Quando uma ação não está disponível para leads, o botão aparece desabilitado com uma explicação.
+
+##### Agendar pelo perfil do contato (novo)
+
+Marque o atendimento sem sair da conversa. O botão **Agendar**, no perfil do contato, abre o agendamento no próprio painel lateral, com a disponibilidade real da agenda do Amigo Clinic. Ao terminar, o paciente já pode receber a confirmação na mesma conversa.
+
+<figure><img src="../../.gitbook/assets/image (102).png" alt=""><figcaption></figcaption></figure>
+
+**1. Cadastro (somente para leads)**
+
+Se o contato ainda é um lead, o agendamento começa pelo cadastro do paciente. Paciente já cadastrado vai direto para o agendamento.
+
+* Os dados que o lead já tem vêm preenchidos e marcados com **Do lead**.
+* Nome completo e celular são obrigatórios. Os demais campos seguem as regras de cadastro de pacientes da clínica.
+* A origem do lead passa para o cadastro do paciente. Assim, a conversão continua atribuída nos relatórios.
+* Clique em **Cadastrar e continuar**. A conversa registra que o lead foi cadastrado como paciente.
+* Precisa corrigir algo? Clique em **Cadastro**, no topo do painel. Os dados continuam preenchidos, e avançar de novo não cria um cadastro duplicado.
+
+**2. Agendamento**
+
+<figure><img src="../../.gitbook/assets/image (103).png" alt=""><figcaption></figcaption></figure>
+
+1. **Tipo de atendimento:** escolha o tipo, como consulta, avaliação ou retorno. O calendário e os horários aparecem depois dessa escolha.
+2. **Unidade (opcional):** deixe em Todas as unidades ou escolha uma unidade para filtrar as vagas.
+3. **Pagamento:** se o paciente tem convênio no cadastro, o painel já abre em **Convênio**, com esse convênio selecionado. Sem convênio, abre em **Particular**.
+4. **Profissional:** vem em **Qualquer profissional**. Escolha um profissional para ver só as vagas dele.
+5. **Data:** o calendário já vem aberto. Ponto verde indica dia com vagas, e ponto amarelo, dia com poucas vagas. Dias sem vaga ficam desabilitados.
+6. **Horário:** filtre por **Manhã** ou **Tarde**. Os horários aparecem agrupados por profissional e unidade, e a duração segue a configuração da agenda.
+7. **Observação (opcional):** clique em **Adicionar observação** para deixar um recado no agendamento.
+
+O resumo no rodapé mostra data, horário, profissional, unidade e pagamento. Confira e clique em **Confirmar agendamento**.
+
+Ao confirmar:
+
+* o agendamento entra na agenda do Amigo Clinic e aparece no perfil do contato, em Atendimentos;
+* a conversa registra uma mensagem de sistema com o agendamento e quem o fez;
+* com **Enviar confirmação nesta conversa** ligado, o paciente recebe na conversa o tipo, a data, o horário, o profissional e a unidade do agendamento.
+
+A opção de confirmação vem desligada quando a clínica já tem a mensagem automática de pós-agendamento ativa. Assim, o paciente não recebe duas confirmações. Você pode mudar a opção antes de confirmar. Se a janela de 24 horas do WhatsApp estiver encerrada, a confirmação não é enviada.
+
+**3. Procedimentos e pagamento**
+
+Depois de confirmar, o painel mostra o resumo do agendamento e os procedimentos do tipo de atendimento.
+
+* Adicione ou remova procedimentos e ajuste o valor de cada um. O total é somado automaticamente.
+* Em atendimento particular, use **Enviar link de pagamento** para gerar a cobrança no Amigo Pay e enviá-la na conversa. O botão fica disponível quando o total é maior que zero. Em convênio, o botão não aparece.
+* Para mudar data, horário ou profissional, clique em **Editar**. A mensagem ao paciente avisa que o agendamento foi alterado. Se o atendimento foi alterado no Amigo Clinic enquanto o painel estava aberto, a edição não é salva e o painel avisa.
+* Clique em **Concluir** para voltar ao perfil do contato.
+
+Encaixes continuam sendo feitos pela agenda do Amigo Clinic.
 
 ### 12. Perfil do contato
 
