@@ -2,7 +2,7 @@
 
 Com a Base de conhecimento, você ensina ao Agente Flow tudo o que ele pode informar aos pacientes: convênios aceitos, valores, regras de cancelamento, prazos de retorno, endereço das unidades e as dúvidas mais comuns da sua clínica.
 
-Em vez de um texto livre, a base é organizada em **8 seções**, uma para cada assunto. Cada seção tem campos próprios, muitos deles já preenchidos com o que está cadastrado no Amigo. Assim, o agente sabe exatamente onde buscar cada resposta, e a clínica sabe exatamente o que ele vai dizer.
+Em vez de um texto livre, a base é organizada em **9 seções**, uma para cada assunto. Cada seção tem campos próprios, muitos deles já preenchidos com o que está cadastrado no Amigo. Assim, o agente sabe exatamente onde buscar cada resposta, e a clínica sabe exatamente o que ele vai dizer.
 
 {% hint style="success" %}
 **Na prática:** quando um paciente pergunta "vocês atendem Bradesco Saúde?", o agente confere a lista de convênios marcados na base antes de oferecer horário. Se o convênio não está lá, ele responde que a clínica não atende, sem prometer exceção.
@@ -16,16 +16,16 @@ Veja o tour completo:
 A Base de conhecimento está disponível no modo **Agente Flow Intelligent**.
 {% endhint %}
 
-## Já usa uma base de conhecimento? Nada muda até você salvar
+## Já usa uma base de conhecimento? Nada muda até você aplicar
 
-Se a sua clínica já tinha uma base cadastrada, ela **continua funcionando normalmente**. O agente segue respondendo com o conteúdo atual enquanto nenhuma seção nova for salva.
+Se a sua clínica já tinha uma base cadastrada, ela **continua funcionando normalmente**. O agente segue respondendo com o conteúdo atual enquanto a base nova não for aplicada, mesmo que você já tenha salvado algumas seções.
 
-A troca só acontece quando a clínica decide: **ao salvar a primeira seção**, o agente passa a responder com o que estiver nas novas seções. Até lá, você pode abrir, conhecer e preencher as seções com calma.
+A troca só acontece quando a clínica decide: **ao clicar em Aplicar base de conhecimento**, o agente passa a responder com o que estiver nas novas seções. Salvar uma seção não faz essa troca. Até lá, você pode abrir, conhecer, preencher e salvar as seções com calma.
 
 Ao entrar na tela, você verá o aviso _"A configuração da base de conhecimento mudou. A sua continua funcionando."_. Clique em **Ver itens anteriores** para consultar o conteúdo que você já tinha cadastrado e aproveitá-lo no preenchimento das novas seções.
 
 {% hint style="warning" %}
-**Antes do primeiro salvamento:** preencha primeiro as seções mais importantes para o seu atendimento, como Convênios e formas de pagamento e Localização. Depois que a primeira seção for salva, o agente passa a usar só as novas seções, e o conteúdo anterior deixa de valer.
+**Antes de aplicar:** preencha e salve primeiro as seções mais importantes para o seu atendimento, como Convênios e formas de pagamento e Localização. Depois de aplicada, o agente passa a usar só as novas seções, o conteúdo anterior deixa de valer e não é possível voltar para a base antiga.
 {% endhint %}
 
 ## Como acessar
@@ -35,18 +35,19 @@ Ao entrar na tela, você verá o aviso _"A configuração da base de conheciment
 
 ## A lista de seções
 
-A tela abre com as 8 seções e o progresso da base, por exemplo, **"3 de 8 seções completas"**.
+A tela abre com as 9 seções e o progresso da base, por exemplo, **"3 de 9 seções completas"**.
 
-| Seção                                           | O que o agente usa dela                                                                   |
-| ----------------------------------------------- | ----------------------------------------------------------------------------------------- |
-| **Convênios e formas de pagamento**             | Convênios aceitos, valores particulares e formas de pagamento.                            |
-| **Serviços e especialidades oferecidas**        | O que a clínica atende, incluindo teleconsulta, para não oferecer o que não existe.       |
-| **Cancelamento, reagendamento e faltas**        | Regras para quando o paciente quer desmarcar, remarcar ou se atrasou.                     |
-| **Retornos**                                    | Prazo do retorno sem custo, com quem é feito e o que levar.                               |
-| **Guias e autorização**                         | Quando o convênio exige autorização prévia e o que fazer se a guia não saiu.              |
-| **Resultados e documentos**                     | Prazo e canal de entrega de resultados, segunda via de documentos e renovação de receita. |
-| **Localização e como chegar**                   | Endereço, referência, estacionamento e acessibilidade de cada unidade.                    |
-| **Perguntas frequentes específicas da clínica** | Perguntas e respostas que o agente usa palavra por palavra.                               |
+| Seção                                           | O que o agente usa dela                                                                                                 |
+| ----------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| **Sobre a clínica**                             | Texto livre com a apresentação da clínica: história, diferenciais, estrutura e o que mais o paciente costuma perguntar. |
+| **Convênios e formas de pagamento**             | Convênios aceitos, valores particulares e formas de pagamento.                                                          |
+| **Serviços e especialidades oferecidas**        | O que a clínica atende, incluindo teleconsulta, para não oferecer o que não existe.                                     |
+| **Cancelamento, reagendamento e faltas**        | Regras para quando o paciente quer desmarcar, remarcar ou se atrasou.                                                   |
+| **Retornos**                                    | Prazo do retorno sem custo, com quem é feito e o que levar.                                                             |
+| **Guias e autorização**                         | Quando o convênio exige autorização prévia e o que fazer se a guia não saiu.                                            |
+| **Resultados e documentos**                     | Prazo e canal de entrega de resultados, segunda via de documentos e renovação de receita.                               |
+| **Localização e como chegar**                   | Endereço, referência, estacionamento e acessibilidade de cada unidade.                                                  |
+| **Perguntas frequentes específicas da clínica** | Perguntas e respostas próprias da clínica, que o agente usa como base para responder.                                   |
 
 Cada seção mostra um status:
 
@@ -68,14 +69,32 @@ Toda seção segue o mesmo formato:
 4. Clique em **Salvar seção** e confirme.
 
 {% hint style="info" %}
-Cada seção é salva e ativada de forma independente. O que você salvar já vale para o agente, mesmo que as outras seções continuem em branco. Não é preciso completar tudo de uma vez.
+Cada seção é salva de forma independente, e não é preciso completar tudo de uma vez. Enquanto a base nova não for aplicada, salvar uma seção não muda nada para o agente. Depois de aplicada, o que você salvar já vale para o agente, mesmo que as outras seções continuem em branco.
 {% endhint %}
 
-O salvamento vale na hora, inclusive para as conversas em andamento. O agente pode levar até 5 minutos para começar a usar a versão nova.
+Com a base nova aplicada, o salvamento vale na hora, inclusive para as conversas em andamento. O agente pode levar até 5 minutos para começar a usar a versão nova.
 
 Se você clicar em **Voltar para as seções** com alterações não salvas, o sistema pergunta se deseja **Salvar** ou **Descartar**. Nada se perde sem a sua confirmação.
 
+### Aplicar a base de conhecimento
+
+Se a sua clínica ainda usa a base antiga, ou não tinha base, as seções salvas só passam a valer depois que a base nova for aplicada.
+
+1. Preencha e salve as seções.
+2. No fim da lista de seções, clique em **Aplicar base de conhecimento.**
+3. Leia o aviso e confirme.
+
+Se ainda houver seções não salvas, o sistema mostra quantas faltam e pede confirmação. Nos assuntos dessas seções, o agente vai dizer ao paciente que não tem a informação.
+
+Ao confirmar, a base antiga deixa de ser usada, inclusive nas conversas em andamento, e não é possível voltar para ela. Depois disso, o botão some da tela e cada seção salva passa a valer na hora.
+
 ## O que preencher em cada seção
+
+#### Sobre a clínica
+
+* **Apresentação da clínica:** texto livre, com até 1.000 caracteres, para contar a história, os diferenciais, a estrutura e o que mais o paciente costuma perguntar. O agente usa esse texto para apresentar a clínica e responder perguntas gerais sobre ela.
+* Quando o texto contradiz outra seção, vale a outra seção. Por isso, deixe valores, convênios e prazos nas seções próprias.
+* Clínica que não preencher esta seção continua funcionando normalmente.
 
 ### Convênios e formas de pagamento
 
@@ -95,7 +114,7 @@ Para incluir ou remover um convênio da lista, altere o cadastro em **Configura�
 
 ### Serviços e especialidades oferecidas
 
-* **Especialidades atendidas** e **exames e procedimentos realizados:** listas vindas do cadastro do Amigo. O agente confirma se o serviço existe antes de oferecer horário.
+* **Especialidades atendidas** e **Procedimentos:** listas vindas do cadastro do Amigo. Marque o que o agente pode oferecer, ou ligue **Incluir todas as especialidades cadastradas** e **Incluir todos os procedimentos cadastrados** para que os novos entrem automaticamente. A lista de procedimentos não mostra as unidades de cada item. O agente confirma se o serviço existe antes de oferecer horário.
 * Especialidades sem profissional com agenda ativa aparecem travadas, com a indicação **"Sem agenda ativa — o agente não oferece"**.
 * **O que a clínica não faz:** o agente responde que o serviço não é oferecido, sem sugerir alternativas.
 * **Teleconsulta:** ligue para informar como funciona, quais especialidades atendem online e o que o paciente precisa.
@@ -141,7 +160,7 @@ Cada unidade cadastrada tem a sua aba. Para cada uma, preencha:
 
 ### Perguntas frequentes específicas da clínica
 
-Use esta seção para as perguntas que são só da sua clínica. O agente responde com o texto cadastrado, palavra por palavra, e reconhece variações da mesma pergunta.
+Use esta seção para as perguntas que são só da sua clínica. O agente usa o texto cadastrado como base da resposta e reconhece variações da mesma pergunta. A resposta pode sair com pequenas diferenças de redação, sem mudar o conteúdo.
 
 1. Clique em **Adicionar pergunta** e preencha a pergunta e a resposta.
 2. Ou clique em **Importar de PDF** para trazer perguntas de um material que a clínica já tem. As perguntas encontradas entram na lista para você revisar antes de salvar.
@@ -181,7 +200,7 @@ Com a nova Base de conhecimento, a clínica passa a:
 
 <summary>Já tenho uma base de conhecimento. Vou perder o que cadastrei?</summary>
 
-Não. A sua base atual continua funcionando e o agente segue usando ela enquanto nenhuma seção nova for salva. O conteúdo anterior pode ser consultado em **Ver itens anteriores**.
+Não. A sua base atual continua funcionando e o agente segue usando ela enquanto a base nova não for aplicada, mesmo que você já tenha salvado seções novas. O conteúdo anterior pode ser consultado em **Ver itens anteriores**.
 
 </details>
 
@@ -189,7 +208,7 @@ Não. A sua base atual continua funcionando e o agente segue usando ela enquanto
 
 <summary>Quando o agente passa a usar as novas seções?</summary>
 
-Ao salvar a primeira seção. A partir daí, o agente responde com o que estiver nas novas seções.
+Quando alguém clica em Aplicar base de conhecimento e confirma. Salvar seções antes disso não muda as respostas do agente. Depois de aplicada, não é possível voltar para a base antiga.
 
 </details>
 
@@ -197,7 +216,7 @@ Ao salvar a primeira seção. A partir daí, o agente responde com o que estiver
 
 <summary>Preciso preencher todas as seções de uma vez?</summary>
 
-Não. Cada seção é salva e ativada de forma independente. Seções vazias não entram nas respostas do agente, e seções incompletas entram só com os campos preenchidos.
+Não. Cada seção é salva de forma independente, e dá para aplicar a base com seções faltando: o sistema avisa quantas não foram salvas e, nesses assuntos, o agente diz ao paciente que não tem a informação. Seções incompletas entram só com os campos preenchidos.
 
 </details>
 
@@ -205,7 +224,7 @@ Não. Cada seção é salva e ativada de forma independente. Seções vazias nã
 
 <summary>Em quanto tempo o agente usa uma informação que acabei de salvar?</summary>
 
-O salvamento vale na hora, inclusive para as conversas em andamento. O agente pode levar até 5 minutos para começar a usar a versão nova.
+Com a base nova aplicada, o salvamento vale na hora, inclusive para as conversas em andamento. Antes de aplicar, salvar não muda nada para o agente. O agente pode levar até 5 minutos para começar a usar a versão nova.
 
 </details>
 
