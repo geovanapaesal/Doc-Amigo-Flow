@@ -41,6 +41,7 @@
   * [📲 Como fazer a portabilidade de um número com API Oficial para o Amigo Flow](atalhos/faq/como-fazer-a-portabilidade-de-um-numero-com-api-oficial-para-o-amigo-flow.md)
   * [Como solicitar revisão de banimento/bloqueio da conta no WhatsApp (API Oficial da Meta)](atalhos/faq/como-solicitar-revisao-de-banimento-bloqueio-da-conta-no-whatsapp-api-oficial-da-meta.md)
   * [Removendo um número do Portfólio Empresarial](atalhos/faq/removendo-um-numero-do-portfolio-empresarial.md)
+  * [Como resolver o erro "Problema com pagamento" da Meta](atalhos/faq/como-resolver-o-erro-problema-com-pagamento-da-meta.md)
 
 ## Funcionalidades
 
